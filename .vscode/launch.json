@@ -1,0 +1,35 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Nshape",
+            "request": "launch",
+            "mainClass": "Nshape",
+            "projectName": "java_8e6499fd"
+        },
+        {
+            "type": "java",
+            "name": "NShape",
+            "request": "launch",
+            "mainClass": "NShape",
+            "projectName": "java_8e6499fd"
+        },
+        {
+            "type": "java",
+            "name": "LinkedList",
+            "request": "launch",
+            "mainClass": "LinkedList",
+            "projectName": "java_8e6499fd"
+        },
+        {
+            "name": "C++ Run",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/hello.exe",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "MIMode": "gdb"
+        }
+    ]
+}
